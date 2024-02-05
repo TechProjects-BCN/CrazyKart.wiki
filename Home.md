@@ -8,7 +8,10 @@ Links:
 search for "HHJ30NT36v controller" finds hits for Electric Motor Controller.  
 https://www.amazon.com/Electric-Controller-Brushless-Bicycle-Scooter/dp/B07JN67Z3Z
 
-video on hooking up a motor:   
+Explanation of ebike wiring  
+https://www.youtube.com/watch?v=PuwnFMHHtaE
+
+video on hooking up an unknown motor (720 wire combination!!!!):   
 https://www.youtube.com/watch?v=Bvym-lX9Rk0
 
 FRC CIM motor This is a quick intro into these motors by Andymark  
